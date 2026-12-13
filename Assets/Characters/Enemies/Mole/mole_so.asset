@@ -18,4 +18,4 @@ MonoBehaviour:
   onDamageClipVolume: 1
   flinchDuration: 0.6
   freezeDuration: 0.6
-  moveSpeed: 1
+  moveSpeed: 0.7

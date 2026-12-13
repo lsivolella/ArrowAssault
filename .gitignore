@@ -416,3 +416,5 @@ crashlytics-build.properties
 # Third-party plugin (Asset Store license, not redistributed)
 /[Aa]ssets/AstarPathfindingProject/
 /[Aa]ssets/AstarPathfindingProject.meta
+/[Aa]ssets/_TerrainAutoUpgrade/
+/[Aa]ssets/_TerrainAutoUpgrade.meta

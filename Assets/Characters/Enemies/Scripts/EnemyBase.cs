@@ -12,6 +12,7 @@ public class EnemyBase : CharacterBase
     private Color freezeColor = Color.blue;
 
     // General Variables
+    public Vector2 Center { get { return transform.Find("center").position; } }
     public EnemiesConfigurationSO ConfigSO { get { return configSO; } }
     public bool IsFrozen { get; private set; } = false; // TODO: check real necessity
     public bool CanMove { get; private set; } = true;
